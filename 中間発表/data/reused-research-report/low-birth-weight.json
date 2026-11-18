@@ -1,0 +1,47 @@
+[
+  {
+    "year": 1951,
+    "low_birth_weight_count": 157048,
+    "low_birth_weight_share": 0.0735
+  },
+  {
+    "year": 1960,
+    "low_birth_weight_count": 113641,
+    "low_birth_weight_share": 0.0708
+  },
+  {
+    "year": 1970,
+    "low_birth_weight_count": 109726,
+    "low_birth_weight_share": 0.0567
+  },
+  {
+    "year": 1980,
+    "low_birth_weight_count": 81659,
+    "low_birth_weight_share": 0.0518
+  },
+  {
+    "year": 1990,
+    "low_birth_weight_count": 77332,
+    "low_birth_weight_share": 0.0633
+  },
+  {
+    "year": 2000,
+    "low_birth_weight_count": 102888,
+    "low_birth_weight_share": 0.0864
+  },
+  {
+    "year": 2010,
+    "low_birth_weight_count": 103049,
+    "low_birth_weight_share": 0.0962
+  },
+  {
+    "year": 2020,
+    "low_birth_weight_count": 77539,
+    "low_birth_weight_share": 0.0922
+  },
+  {
+    "year": 2023,
+    "low_birth_weight_count": 70151,
+    "low_birth_weight_share": 0.0965
+  }
+]

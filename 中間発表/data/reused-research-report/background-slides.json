@@ -1,0 +1,1960 @@
+{
+  "4": {
+    "source_page": 4,
+    "title": "研究背景",
+    "objects": [
+      {
+        "kind": "chart",
+        "x": 51.968503937007874,
+        "y": 198.4251968503937,
+        "width": 1096.0629921259842,
+        "height": 557.4803149606299,
+        "rotation": 0.0
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 742,
+        "width": 1096.0629921259842,
+        "height": 60,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "runs": [
+              {
+                "text": "低出生体重児の割合は近年約1割",
+                "size": 40,
+                "bold": true,
+                "color": "#0070c0"
+              }
+            ]
+          }
+        ],
+        "text": "出生数減少の中で低出生体重児の割合は増加",
+        "anchor": "b",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 1015.0,
+        "y": 262.0,
+        "width": 132.0,
+        "height": 48.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "transparent",
+        "stroke": "#FF0000",
+        "strokeWidth": 3.3333333333333335,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 160.62992125984252,
+        "width": 94.48818897637796,
+        "height": 37.79527559055118,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "（人）",
+                "size": 30.0,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "（人）",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 116.22047244094487,
+        "width": 1096.0629921259842,
+        "height": 42.51968503937008,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "低出生体重児数とその割合",
+                "size": 33.333333,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "出生数と低出生体重児割合",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 388.8812260562961,
+        "y": 126.2653717075672,
+        "width": 164.23229854357587,
+        "height": 221.67735386205194,
+        "rotation": 90.0,
+        "src": "/images/reused-research-report/image6.jpeg",
+        "crop": {
+          "l": 0.13582,
+          "t": 0.2325,
+          "r": 0.25254,
+          "b": 0.14831
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "ellipse"
+      },
+      {
+        "kind": "pic",
+        "x": 496.72948782729884,
+        "y": 230.29312598390896,
+        "width": 48.63739837773925,
+        "height": 41.921003147096705,
+        "rotation": 93.89185,
+        "src": "/images/reused-research-report/image7.png",
+        "crop": {
+          "l": 0.17288,
+          "t": 0.17842,
+          "r": 0.1445,
+          "b": 0.23323
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "ellipse"
+      },
+      {
+        "kind": "sp",
+        "x": 333.2020997375329,
+        "y": 319.22122063676636,
+        "width": 275.59055118110234,
+        "height": 36.001876476094495,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "実際の低出生体重児",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "実際の低出生体重児",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 42.047244094488185,
+        "y": 813,
+        "width": 1087.0866141732283,
+        "height": 35,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "[1]厚生労働省, “人口動態調査 人口動態統計 確定数 出生（上巻）表4-25 性・年次別にみた出生時の体重（500g階級）別出生数及び百分率並びに出生時の平均体重”,政府統計の総合窓口（e-Stat）, ",
+                "size": 15,
+                "bold": false,
+                "color": "#656565"
+              },
+              {
+                "text": "https://www.e-stat.go.jp/dbview?sid=0003411614",
+                "size": 15,
+                "bold": false,
+                "color": "#151515"
+              },
+              {
+                "text": ",（参照日：2026/01/15）.",
+                "size": 15,
+                "bold": false,
+                "color": "#656565"
+              }
+            ]
+          }
+        ],
+        "text": "[1]厚生労働省, “人口動態調査 人口動態統計 確定数 出生（上巻）表4-25 性・年次別にみた出生時の体重（500g階級）別出生数及び百分率並びに出生時の平均体重”,政府統計の総合窓口（e-Stat）, https://www.e-stat.go.jp/dbview?sid=0003411614,（参照日：2026/01/15）.",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0,
+          "rIns": 0,
+          "tIns": 0,
+          "bIns": 0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 1072.4409448818897,
+        "y": 762.992125984252,
+        "width": 75.59055118110236,
+        "height": 75.59055118110236,
+        "rotation": 11.31675,
+        "src": "/images/reused-research-report/image8.svg",
+        "crop": {
+          "l": 0.04002,
+          "t": -0.04,
+          "r": -0.03998,
+          "b": 0.04
+        },
+        "flipH": true,
+        "flipV": false,
+        "geometry": "rect"
+      }
+    ]
+  },
+  "5": {
+    "source_page": 5,
+    "title": "研究背景",
+    "objects": [
+      {
+        "kind": "table",
+        "x": 51.968503937007874,
+        "y": 356.6666666666667,
+        "width": 1096.0629921259842,
+        "height": 399.23884514435696,
+        "rotation": 0.0,
+        "columns": [
+          1096.0629921259842
+        ],
+        "rows": [
+          {
+            "height": 399.23884514435696,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "l",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "t",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 116.22047244094487,
+        "width": 682.4146981627297,
+        "height": 83.98950131233596,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "新生児集中治療室",
+                "size": 23.333333333333332,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          },
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "（Neonatal Intensive Care Unit：NICU）",
+                "size": 23.333333333333332,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          },
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "新生児治療回復室（Growing Care Unit：GCU）",
+                "size": 23.333333333333332,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "新生児集中治療室（Neonatal Intensive Care Unit：NICU）\n新生児治療回復室（Growing Care Unit：GCU）",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 758.6981627296587,
+        "y": 116.22047244094487,
+        "width": 389.3333333333333,
+        "height": 183.33333333333334,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image9.jpeg",
+        "crop": {
+          "l": 0.11531,
+          "t": 0.21979,
+          "r": 0.0,
+          "b": 0.01506
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 210.20997375328085,
+        "width": 616.7979002624672,
+        "height": 73.49081364829397,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "低出生体重児などの観察や処置を必要とする新生児はNICU/GCUに入院対象",
+                "size": 30.0,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "低出生体重児などの観察や処置を必要とする新生児はNICU/GCUに入院対象",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 93.47270341207349,
+        "y": 651.2904199475065,
+        "width": 495.18884514435695,
+        "height": 88.85931758530184,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "看護師1人が同時に",
+                "size": 30.0,
+                "bold": false,
+                "color": "#151515"
+              },
+              {
+                "text": "\n"
+              },
+              {
+                "text": "最大",
+                "size": 30.0,
+                "bold": false,
+                "color": "#151515"
+              },
+              {
+                "text": "3名の新生児をもつ",
+                "size": 30.0,
+                "bold": true,
+                "color": "#0070C0"
+              }
+            ]
+          }
+        ],
+        "text": "看護師1人が同時に\n最大3名の新生児をもつ",
+        "anchor": "t",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 72.01417322834646,
+        "y": 521.1876640419947,
+        "width": 544.7728346456693,
+        "height": 110.2503937007874,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "#F07800",
+        "stroke": "transparent",
+        "strokeWidth": 1.6666666666666667,
+        "geometry": "roundRect"
+      },
+      {
+        "kind": "pic",
+        "x": 163.8967629044785,
+        "y": 519.6992125984252,
+        "width": 92.08932555771135,
+        "height": 110.2503937007874,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image10.svg",
+        "crop": {},
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 85.94527778291507,
+        "y": 519.6992125984252,
+        "width": 92.08932555771135,
+        "height": 110.2503937007874,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image11.svg",
+        "crop": {},
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 486.1242306809714,
+        "y": 521.1875328083989,
+        "width": 92.08932555771135,
+        "height": 110.2503937007874,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image12.svg",
+        "crop": {},
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 254.83577757072993,
+        "y": 517.8515748031496,
+        "width": 92.08932555771135,
+        "height": 110.2503937007874,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image11.svg",
+        "crop": {},
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 377.88001964101386,
+        "y": 519.9123359580052,
+        "width": 100.64255678981802,
+        "height": 109.05472440944882,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": " :",
+                "size": 80.0,
+                "bold": true,
+                "color": "#FFFFFF"
+              }
+            ]
+          }
+        ],
+        "text": " :",
+        "anchor": "t",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 102.80419947506562,
+        "y": 372.4224409448819,
+        "width": 476.5259842519685,
+        "height": 52.50787401574803,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "各新生児には",
+                "size": 30.0,
+                "bold": false,
+                "color": "#151515"
+              },
+              {
+                "text": "多くのケア",
+                "size": 30.0,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "が必要",
+                "size": 30.0,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "各新生児には多くのケアが必要",
+        "anchor": "t",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 295.7094488188976,
+        "y": 432.6429133858268,
+        "width": 80.33713910761155,
+        "height": 77.49593175853018,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "#000000",
+        "stroke": "#000000",
+        "strokeWidth": 1.6666666666666667,
+        "geometry": "mathPlus"
+      },
+      {
+        "kind": "sp",
+        "x": 700.5821522309711,
+        "y": 485.44343832021,
+        "width": 58.43438320209974,
+        "height": 113.64330708661417,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "#000000",
+        "stroke": "#000000",
+        "strokeWidth": 1.6666666666666667,
+        "geometry": "rightArrow"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 751,
+        "width": 1096.0629921259842,
+        "height": 60,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "医療者が新生児一人一人を継続的に観察は困難",
+                "size": 40.0,
+                "bold": true,
+                "color": "#0070C0"
+              }
+            ]
+          }
+        ],
+        "text": "医療者が新生児一人一人を継続的に観察は困難",
+        "anchor": "b",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 310.0,
+        "width": 262.4671916010499,
+        "height": 40.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "課題",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "課題",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 53.85826771653543,
+        "y": 813,
+        "width": 1077.1653543307086,
+        "height": 35,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "[2]基本診療料の施設基準等及びその届出に関する手続きの取扱いについて",
+                "size": 15,
+                "bold": false,
+                "color": "#656565"
+              },
+              {
+                "text": "https://www.mhlw.go.jp/content/12404000/001293317.pdf#page=191.00",
+                "size": 15,
+                "bold": false,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "[2]基本診療料の施設基準等及びその届出に関する手続きの取扱いについてhttps://www.mhlw.go.jp/content/12404000/001293317.pdf#page=191.00",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0,
+          "rIns": 0,
+          "tIns": 0,
+          "bIns": 0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 761.0354330708661,
+        "y": 432.64278215223095,
+        "width": 376.5994750656168,
+        "height": 251.06627296587925,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image13.png",
+        "crop": {
+          "l": 0.0,
+          "t": 0.0,
+          "r": 0.0,
+          "b": 0.0
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      }
+    ]
+  },
+  "6": {
+    "source_page": 6,
+    "title": "研究背景",
+    "objects": [
+      {
+        "kind": "table",
+        "x": 478.6666666666667,
+        "y": 163.33333333333334,
+        "width": 669.3333333333334,
+        "height": 562.7821522309711,
+        "rotation": 0.0,
+        "columns": [
+          334.6666666666667,
+          334.6666666666667
+        ],
+        "rows": [
+          {
+            "height": 50.0,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "身体運動",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#FFFFFF"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#F79646",
+                "anchor": "ctr",
+                "rowSpan": 1,
+                "gridSpan": 2,
+                "merged": false
+              },
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#F79646",
+                "anchor": "t",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": true
+              }
+            ]
+          },
+          {
+            "height": 160.0,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "神経発達を反映する重要な行動情報",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  },
+                  {
+                    "align": "l",
+                    "bullet": "•",
+                    "runs": [
+                      {
+                        "text": "四肢の動き",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  },
+                  {
+                    "align": "l",
+                    "bullet": "•",
+                    "runs": [
+                      {
+                        "text": "姿勢変化",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "t",
+                "rowSpan": 1,
+                "gridSpan": 2,
+                "merged": false
+              },
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "t",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": true
+              }
+            ]
+          },
+          {
+            "height": 50.0,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "目視観察",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FDEFE9",
+                "anchor": "ctr",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              },
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "センサー等",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FDEFE9",
+                "anchor": "ctr",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          },
+          {
+            "height": 302.7821522309711,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "継続的な観察は困難",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "b",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              },
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "新生児に負担",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "b",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 116.22047244094487,
+        "width": 1096.0629921259842,
+        "height": 40.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "新生児は主に",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#151515"
+              },
+              {
+                "text": "バイタル",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "と",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#151515"
+              },
+              {
+                "text": "身体運動",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "を観察する",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "新生児は主にバイタルと身体運動を観察する",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 740.3149606299213,
+        "width": 1096.0629921259842,
+        "height": 95.90551181102362,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "センサーでは新生児に負担が大きい",
+                "size": 40.0,
+                "bold": true,
+                "color": "#0070C0"
+              }
+            ]
+          },
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "目視観察は客観性に欠け、人的負担も大きい",
+                "size": 40.0,
+                "bold": true,
+                "color": "#0070C0"
+              }
+            ]
+          }
+        ],
+        "text": "センサーでは新生児に負担が大きい\n目視観察は客観性に欠け、人的負担も大きい",
+        "anchor": "b",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "table",
+        "x": 51.968503937007874,
+        "y": 163.33333333333334,
+        "width": 421.65354330708664,
+        "height": 562.7821522309711,
+        "rotation": 0.0,
+        "columns": [
+          421.65354330708664
+        ],
+        "rows": [
+          {
+            "height": 50.0,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "バイタル",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#FFFFFF"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#F79646",
+                "anchor": "ctr",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          },
+          {
+            "height": 160.0,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "生命状態を示す基本的な指標",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  },
+                  {
+                    "align": "l",
+                    "bullet": "•",
+                    "runs": [
+                      {
+                        "text": "心拍数",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  },
+                  {
+                    "align": "l",
+                    "bullet": "•",
+                    "runs": [
+                      {
+                        "text": "呼吸数",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  },
+                  {
+                    "align": "l",
+                    "bullet": "•",
+                    "runs": [
+                      {
+                        "text": "血中酸素飽和度　など",
+                        "size": 30.0,
+                        "bold": false,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "t",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          },
+          {
+            "height": 50.0,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": "専用機械",
+                        "size": 30.0,
+                        "bold": true,
+                        "color": "#151515"
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FDEFE9",
+                "anchor": "ctr",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          },
+          {
+            "height": 302.7821522309711,
+            "cells": [
+              {
+                "paragraphs": [
+                  {
+                    "align": "ctr",
+                    "bullet": null,
+                    "runs": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  }
+                ],
+                "fill": "#FCDDCF",
+                "anchor": "b",
+                "rowSpan": 1,
+                "gridSpan": 1,
+                "merged": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "sp",
+        "x": 478.6666666666667,
+        "y": 373.3333333333333,
+        "width": 334.6666666666667,
+        "height": 352.7821522309711,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "transparent",
+        "stroke": "#FF0000",
+        "strokeWidth": 3.3333333333333335,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 515.6748031496063,
+        "y": 443.96325459317586,
+        "width": 228.90748031496062,
+        "height": 228.90748031496062,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image14.png",
+        "crop": {
+          "l": 0.0,
+          "t": 0.0,
+          "r": 0.0,
+          "b": 0.0
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 817.142782152231,
+        "y": 463.43687664041994,
+        "width": 316.7304461942257,
+        "height": 189.95997375328085,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image15.png",
+        "crop": {
+          "l": 0.0,
+          "t": 0.0,
+          "r": 0.0,
+          "b": 0.0
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 57.044619422572175,
+        "y": 463.43687664041994,
+        "width": 407.49527559055116,
+        "height": 223.47283464566928,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image16.png",
+        "crop": {
+          "l": 0.0,
+          "t": 0.0,
+          "r": 0.0,
+          "b": 0.0
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      }
+    ]
+  },
+  "7": {
+    "source_page": 7,
+    "title": "研究目的",
+    "objects": [
+      {
+        "kind": "sp",
+        "x": 689.6666666666666,
+        "y": 440.0,
+        "width": 458.3333333333333,
+        "height": 395.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "#FCDDCF",
+        "stroke": "transparent",
+        "strokeWidth": 1.6666666666666667,
+        "geometry": "flowChartProcess"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 393.3333333333333,
+        "width": 475.0,
+        "height": 40.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "優位性",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "優位性",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 440.0,
+        "width": 266.6666666666667,
+        "height": 395.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "#FCDDCF",
+        "stroke": "transparent",
+        "strokeWidth": 1.6666666666666667,
+        "geometry": "flowChartProcess"
+      },
+      {
+        "kind": "sp",
+        "x": 318.6351706036745,
+        "y": 440.0,
+        "width": 357.6666666666667,
+        "height": 395.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "text": "",
+        "anchor": "ctr",
+        "insets": {
+          "lIns": 12.0,
+          "rIns": 12.0,
+          "tIns": 6.0,
+          "bIns": 6.0
+        },
+        "fill": "#FCDDCF",
+        "stroke": "transparent",
+        "strokeWidth": 1.6666666666666667,
+        "geometry": "flowChartProcess"
+      },
+      {
+        "kind": "sp",
+        "x": 55.90551181102362,
+        "y": 664.1666666666666,
+        "width": 258.79265091863516,
+        "height": 72.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "グレースケール",
+                "size": 30.0,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "\n"
+              },
+              {
+                "text": "映像を用いる",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "グレースケール\n映像を用いる",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 320.20997375328085,
+        "y": 664.1666666666666,
+        "width": 354.3307086614173,
+        "height": 108.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "撮影環境が厳しい",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              },
+              {
+                "text": "\n"
+              },
+              {
+                "text": "NICU/GCUにて撮影した",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              },
+              {
+                "text": "\n"
+              },
+              {
+                "text": "リアルデータ",
+                "size": 30.0,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "を使用",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "撮影環境が厳しい\nNICU/GCUにて撮影した\nリアルデータを使用",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 60.333333333333336,
+        "y": 466.6666666666667,
+        "width": 250.0,
+        "height": 187.5,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image17.png",
+        "crop": {},
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 393.18372703412075,
+        "y": 466.6666666666667,
+        "width": 208.56955380577426,
+        "height": 187.5,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image18.jpeg",
+        "crop": {
+          "l": 0.31752,
+          "t": 0.45259,
+          "r": 0.38554,
+          "b": 0.19145
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 169.44094488188975,
+        "y": 552.1784776902887,
+        "width": 38.92388451443569,
+        "height": 33.54330708661417,
+        "rotation": 156.6861,
+        "src": "/images/reused-research-report/image19.png",
+        "crop": {
+          "l": 0.17288,
+          "t": 0.17842,
+          "r": 0.1445,
+          "b": 0.23323
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 488.1968503937008,
+        "y": 545.4330708661417,
+        "width": 27.191601049868765,
+        "height": 23.438320209973753,
+        "rotation": 32.46165,
+        "src": "/images/reused-research-report/image20.png",
+        "crop": {
+          "l": 0.17288,
+          "t": 0.17842,
+          "r": 0.1445,
+          "b": 0.23323
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 689.6666666666666,
+        "y": 393.3333333333333,
+        "width": 458.3333333333333,
+        "height": 40.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "期待される効果",
+                "size": 33.333333333333336,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "期待される効果",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 703.0656167979002,
+        "y": 720.0,
+        "width": 73.2020997375328,
+        "height": 80.0,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image21.png",
+        "crop": {
+          "l": 0.13258,
+          "t": 0.15317,
+          "r": 0.14298,
+          "b": 0.10312
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 789.6666666666666,
+        "y": 742.0,
+        "width": 348.3333333333333,
+        "height": 36.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "診断の補助",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "診断の補助",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 702.6784776902887,
+        "y": 473.3333333333333,
+        "width": 73.97637795275591,
+        "height": 80.0,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image22.png",
+        "crop": {
+          "l": 0.0,
+          "t": 0.0,
+          "r": 0.0,
+          "b": 0.0
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 789.6666666666666,
+        "y": 495.3333333333333,
+        "width": 348.3333333333333,
+        "height": 36.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "24時間での見守り",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "24時間での見守り",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "pic",
+        "x": 699.6666666666666,
+        "y": 596.6666666666666,
+        "width": 80.0,
+        "height": 80.0,
+        "rotation": 0.0,
+        "src": "/images/reused-research-report/image23.png",
+        "crop": {
+          "l": 0.0,
+          "t": 0.0,
+          "r": 0.0,
+          "b": 0.0
+        },
+        "flipH": false,
+        "flipV": false,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 789.6666666666666,
+        "y": 618.6666666666666,
+        "width": 348.3333333333333,
+        "height": 36.0,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "l",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "負担軽減・業務効率化",
+                "size": 30.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "負担軽減・業務効率化",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      },
+      {
+        "kind": "sp",
+        "x": 51.968503937007874,
+        "y": 163.83333333333334,
+        "width": 1096.0629921259842,
+        "height": 150.33385826771652,
+        "rotation": 0.0,
+        "paragraphs": [
+          {
+            "align": "ctr",
+            "bullet": null,
+            "runs": [
+              {
+                "text": "NICU/GCU 環境",
+                "size": 40.0,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "において",
+                "size": 40.0,
+                "bold": true,
+                "color": "#151515"
+              },
+              {
+                "text": "\n"
+              },
+              {
+                "text": "新生児の身体運動を",
+                "size": 40.0,
+                "bold": true,
+                "color": "#151515"
+              },
+              {
+                "text": "目視観察に依存せず",
+                "size": 40.0,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "\n"
+              },
+              {
+                "text": "連続的・客観的",
+                "size": 40.0,
+                "bold": true,
+                "color": "#0070C0"
+              },
+              {
+                "text": "に扱うためのシステムの構築",
+                "size": 40.0,
+                "bold": true,
+                "color": "#151515"
+              }
+            ]
+          }
+        ],
+        "text": "NICU/GCU 環境において\n新生児の身体運動を目視観察に依存せず\n連続的・客観的に扱うためのシステムの構築",
+        "anchor": "t",
+        "insets": {
+          "lIns": 0.0,
+          "rIns": 0.0,
+          "tIns": 0.0,
+          "bIns": 0.0
+        },
+        "fill": "transparent",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "geometry": "rect"
+      }
+    ]
+  }
+}

@@ -1,0 +1,457 @@
+:root {
+  --lecture-orange: #ed7d31;
+  --lecture-page-orange: #c55a11;
+  --lecture-ink: #151515;
+  --lecture-title-size: 46.666667px;
+  --lecture-subheading-size: 33.333333px;
+  --lecture-body-size: 30px;
+  --lecture-summary-size: 40px;
+}
+
+.slidev-layout {
+  position: relative;
+  box-sizing: border-box;
+  width: 1200px;
+  height: 900px;
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+  color: var(--lecture-ink);
+  font-family: Meiryo, 'メイリオ', sans-serif;
+  font-size: var(--lecture-body-size);
+  line-height: 1.45;
+}
+
+/* 富士通資料の本文ページ：黒い大見出し、オレンジ線、下部の章帯 */
+.lecture-title {
+  position: absolute;
+  inset: 12px 32px auto;
+  height: 58px;
+  display: flex;
+  align-items: center;
+}
+.lecture-title h1 {
+  margin: 0;
+  color: #000;
+  font-size: var(--lecture-title-size);
+  font-weight: 700;
+  line-height: 1.2;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+.lecture-rule {
+  position: absolute;
+  top: 73px;
+  left: 25px;
+  right: 27px;
+  height: 11px;
+  border-radius: 6px;
+  background: var(--lecture-orange);
+}
+.lecture-content {
+  position: absolute;
+  inset: 115px 55px 190px;
+}
+.lecture-content h2, .lecture-content h3 {
+  margin: 0 0 20px;
+  color: #000;
+  font-size: var(--lecture-subheading-size);
+  font-weight: 700;
+  line-height: 1.4;
+}
+.lecture-content p, .lecture-content li { font-size: var(--lecture-body-size); }
+.lecture-content p { margin: 0 0 22px; }
+.lecture-content ul, .lecture-content ol { margin: 0; padding-left: 1.3em; }
+.lecture-content li { margin: 0 0 24px; padding: 0; line-height: 1.55; }
+.lecture-content strong { color: var(--lecture-orange); font-weight: 700; }
+.lecture-content img { max-width: 100%; max-height: 520px; object-fit: contain; }
+
+.lecture-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 49px;
+  background: var(--lecture-orange);
+  color: #fff;
+  font-weight: 700;
+}
+.lecture-attribution {
+  position: absolute;
+  left: 32px;
+  right: 66px;
+  bottom: 4px;
+  overflow: hidden;
+  font-size: 22px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.lecture-page {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 52px;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--lecture-page-orange);
+  font-size: 24px;
+}
+
+/* 全ページで目次内の位置が分かる章進行表示 */
+.agenda-progress { position: absolute; z-index: 20; left: 0; right: 0; bottom: 0; height: 49px; display: flex; align-items: stretch; background: var(--lecture-orange); color: rgba(255,255,255,.58); font-size: 22px; font-weight: 700; }
+.agenda-progress ol { display: flex; align-items: center; gap: 18px; margin: 0; padding: 0 68px 0 32px; list-style: none; }
+.agenda-progress li { white-space: nowrap; }
+.agenda-progress li.current { color: #fff; }
+.agenda-progress-number { margin-right: 6px; }
+.agenda-progress-page { position: absolute; top: 0; right: 0; width: 52px; height: 49px; display: flex; align-items: center; justify-content: center; background: var(--lecture-page-orange); color: #fff; font-size: 24px; }
+
+/* 目次：見本スライドと同様、番号と項目を左揃えで大きく並べる */
+.agenda-slide .lecture-content { inset: 130px 72px 90px; }
+.agenda-list { display: grid; gap: 30px; }
+.agenda-row { display: grid; grid-template-columns: 76px 1fr; align-items: start; font-size: 42px; line-height: 1.45; }
+.agenda-number { font-size: 44px; }
+.agenda-row small { color: #333; font-size: 30px; }
+
+/* 章扉：本文見出しの規則は保ち、章番号と題名を大きく置く */
+.chapter-slide .lecture-content { inset: 170px 80px 100px; }
+.chapter-mark { margin: 55px 0 18px; color: var(--lecture-orange); font-size: 36px; font-weight: 700; }
+.chapter-title { color: #111; font-size: 58px; font-weight: 700; line-height: 1.35; }
+.chapter-subtitle { margin-top: 28px; color: #444; font-size: 32px; line-height: 1.5; }
+
+/* 表紙：参考画像のタイトル、英語副題、指導教員、下部の所属情報 */
+.slidev-layout.title-cover { position: relative; display: block; background: #fff; }
+.cover-heading { position: absolute; top: 302px; left: 75px; right: 58px; }
+.cover-heading h1 { margin: 0; color: #111; font-size: 48px; font-weight: 700; line-height: 1.2; }
+.cover-english { position: absolute; top: 432px; left: 75px; right: 70px; color: #222; }
+.cover-english p { margin: 0; font-size: 24px; line-height: 1.3; }
+.cover-rule { position: absolute; top: 510px; left: 35px; right: 12px; height: 5px; border-radius: 3px; background: #ed7d31; }
+.cover-advisor { position: absolute; top: 540px; left: 75px; right: 70px; font-size: 23px; font-weight: 700; line-height: 1.4; }
+.cover-advisor p, .cover-author p, .cover-affiliation p { margin: 0; }
+/* Slidev既定の .slidev-layout p { line-height: 1.5rem } が30pxの2行を重ねるため、親の1.4を継承させる */
+.cover-advisor p { line-height: inherit; }
+.cover-bottom { position: absolute; left: 50%; transform: translateX(-50%); bottom: 78px; width: max-content; max-width: 1050px; height: 82px; display: grid; grid-template-columns: max-content max-content max-content; column-gap: 40px; align-items: center; }
+.cover-author { color: #444; font-size: 32px; font-weight: 700; line-height: 1.2; text-align: center; white-space: nowrap; }
+.cover-author small { font-size: 20px; font-weight: 400; }
+.cover-logo { height: 78px; display: flex; align-items: center; padding-left: 32px; border-left: 1px solid #bdbdbd; }
+.cover-logo img { width: 205px; height: auto; object-fit: contain; }
+.cover-affiliation { align-self: center; color: #555; font-size: 17px; line-height: 1.55; white-space: nowrap; }
+
+/* 章扉：参考画像のように章題を一つだけ置き、下に細いオレンジ線を引く */
+.slidev-layout.chapter-divider { position: relative; display: block; background: #fff; }
+.chapter-divider-title { position: absolute; top: 430px; left: 76px; right: 60px; }
+.chapter-divider-title h1 { margin: 0; color: #111; font-size: 50px; font-weight: 700; line-height: 1.3; }
+.chapter-divider-rule { position: absolute; top: 496px; left: 76px; right: 60px; height: 4px; background: #ed7d31; }
+
+/* 表紙・結びも文字要素で構成し、PPTX上で編集できるようにする */
+.slidev-layout.cover { display: flex; flex-direction: column; justify-content: center; padding: 100px 88px; }
+.slidev-layout.cover::before { position: absolute; top: 105px; left: 26px; right: 26px; height: 11px; border-radius: 6px; background: var(--lecture-orange); content: ''; }
+.slidev-layout.cover h1 { margin: 0 0 28px; color: #111; font-size: 64px; line-height: 1.3; }
+.slidev-layout.cover p { margin: 0 0 26px; color: #222; font-size: 34px; line-height: 1.45; }
+.slidev-layout.cover p:last-child { margin-top: 38px; color: #555; font-size: 26px; }
+
+/* 過去の研究報告に合わせた謝辞ページ */
+.closing-heading { position: absolute; top: 275px; left: 65px; right: 65px; text-align: center; }
+.closing-heading h1 { margin: 0; color: #111; font-size: 56px; font-weight: 700; line-height: 1.25; }
+.closing-acknowledgements { position: absolute; top: 365px; left: 96px; right: 80px; color: #111; font-size: 30px; line-height: 1.3; }
+.closing-acknowledgements p { margin: 0; font-size: inherit; line-height: inherit; }
+.closing-acknowledgements strong { color: #111; font-weight: 700; }
+
+/* 導入：一段の処理フローから、課題と論文の対応へつなぐ */
+.story-slide .lecture-content { inset: 125px 55px 85px; }
+.story-slide .lecture-content h2 { font-size: 36px; margin-bottom: 26px; }
+.story-points { margin-top: 46px; }
+.story-points p { margin-bottom: 28px; }
+.story-takeaway { margin-top: 50px !important; color: var(--lecture-orange); font-size: 36px !important; font-weight: 700; }
+.workflow-table { width: 100%; margin: 28px 0 40px; table-layout: fixed; border-collapse: separate; border-spacing: 5px 0; }
+.workflow-table td { height: 96px; box-sizing: border-box; padding: 0; border: 2px solid #777; text-align: center; vertical-align: middle; font-size: 26px; line-height: 1.2; }
+.workflow-table td.workflow-arrow { width: 24px; border: 0; color: #555; font-size: 24px; }
+.workflow-table td.workflow-input { position: relative; border: 0; }
+.workflow-input::before, .workflow-input::after { position: absolute; inset: 0; content: ''; clip-path: polygon(22px 0, 100% 0, calc(100% - 22px) 100%, 0 100%); }
+.workflow-input::before { background: #777; }
+.workflow-input::after { inset: 3px; background: #fff; }
+.workflow-input span { position: relative; z-index: 1; }
+.workflow-table td.workflow-output { border-radius: 999px; }
+.workflow-table td.proposed-node { border: 3px solid #ed7d31; background: #fff0e5; font-weight: 700; }
+.story-slide .workflow-table { margin-bottom: 12px; }
+.workflow-images { width: 100%; margin: 0 0 25px; table-layout: fixed; border-collapse: separate; border-spacing: 5px 0; }
+.workflow-images td { height: 94px; padding: 0; text-align: center; vertical-align: middle; }
+.workflow-images td:nth-child(2n) { width: 24px; }
+.workflow-images img { display: block; width: 100%; height: 90px; object-fit: contain; }
+.story-slide .lecture-content .story-issues-title { margin-bottom: 24px; font-size: 33.333333px; }
+.issue-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.issue-card { min-height: 205px; box-sizing: border-box; display: grid; grid-template-columns: 155px 1fr; align-items: center; gap: 16px; padding: 14px; background: #f0f0f0; }
+.issue-card img { width: 155px; height: 150px; object-fit: cover; }
+.issue-card strong { display: block; margin-bottom: 12px; font-size: 26px; line-height: 1.25; }
+.issue-card p { margin: 0; font-size: 23px; line-height: 1.35; }
+.paper-links { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
+.paper-link-card { min-height: 228px; display: grid; grid-template-columns: 160px minmax(0, 1fr); align-items: center; gap: 16px; box-sizing: border-box; padding: 14px 18px; background: #f0f0f0; }
+.paper-pdf-preview { display: flex; width: 150px; height: 194px; flex-direction: column; align-items: center; justify-content: space-between; padding: 5px 5px 2px; box-sizing: border-box; border: 1px solid #d5d5d5 !important; background: #fff; color: #555; text-decoration: none; }
+.paper-pdf-preview img { display: block; max-width: 100%; height: 167px; object-fit: contain; }
+.paper-pdf-preview span { font-size: 13px; line-height: 1.2; }
+.paper-link-kicker { display: block; margin-bottom: 4px; color: #c55a11; font-size: 18px; font-weight: 700; }
+.paper-link-copy strong { display: block; margin-bottom: 10px; color: #151515; font-size: 23px; line-height: 1.3; }
+.paper-link-copy p { margin: 0; font-size: 20px; line-height: 1.35; }
+.paper-intro-slide .lecture-content { inset: 125px 55px 85px; }
+.paper-intro { height: 100%; display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 34px; }
+.paper-cover { margin: 0; padding: 12px; background: #f1f1f1; border: 1px solid #ddd; box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+.paper-cover img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
+.paper-cover figcaption { margin-top: 9px; color: #666; font-size: 17px; text-align: right; }
+.paper-intro-copy { align-self: center; }
+.paper-intro-copy .paper-kicker { margin: 0 0 22px; color: #c55a11; font-size: 21px; font-weight: 700; letter-spacing: .04em; }
+.paper-intro-copy h2 { margin: 0 0 20px; color: #111; font-size: 38px; line-height: 1.35; }
+.paper-intro-copy .paper-english-title { margin: 0; color: #4b4b4b; font-size: 17px; line-height: 1.45; }
+.paper-accent-rule { width: 100%; height: 5px; margin: 24px 0; background: var(--lecture-orange); }
+.paper-intro-copy .paper-intro-summary { margin: 0 0 22px; font-size: 25px; line-height: 1.5; }
+.paper-connection { padding: 18px 20px; background: #f0f0f0; }
+.paper-connection span { display: block; margin-bottom: 8px; color: #666; font-size: 18px; font-weight: 700; }
+.paper-connection strong { color: #151515; font-size: 23px; line-height: 1.4; }
+.paper-detail-slide .lecture-content { inset: 125px 55px 85px; }
+.paper-detail-slide .paper-detail-lead { margin: 0 0 22px; color: #444; font-size: 24px; line-height: 1.35; }
+.paper-context-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.paper-context-card { min-height: 112px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding: 14px 18px; background: #f0f0f0; }
+.paper-context-card strong { margin-bottom: 8px; font-size: 24px; }
+.paper-context-card span { font-size: 20px; line-height: 1.3; }
+.paper-caption-flow { min-height: 58px; margin-top: 18px; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 8px 14px; background: #f0f0f0; font-size: 21px; }
+.paper-caption-flow span { color: #555; }
+.paper-caption-flow strong { font-size: 22px; }
+.paper-caption-flow b { color: #777; }
+.paper-example-sentence { margin: 12px 0 0 !important; text-align: center; font-size: 20px !important; }
+.paper-source-line { position: absolute; left: 0; right: 0; bottom: 0; margin: 0 !important; color: #666; font-size: 14px !important; line-height: 1.3; }
+.paper-data-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+.paper-data-strip article { min-height: 102px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 10px; background: #f0f0f0; text-align: center; }
+.paper-data-strip strong { color: var(--lecture-orange); font-size: 27px; line-height: 1.2; }
+.paper-data-strip span { margin-top: 7px; font-size: 18px; line-height: 1.3; }
+.paper-method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.paper-method-card { min-height: 240px; box-sizing: border-box; padding: 20px 22px; background: #f0f0f0; }
+.paper-method-card span { display: block; margin-bottom: 8px; color: #666; font-size: 17px; font-weight: 700; }
+.paper-method-card strong { display: block; margin-bottom: 10px; font-size: 26px; }
+.paper-method-card p { margin: 0 !important; font-size: 20px !important; line-height: 1.45; }
+.paper-method-note { margin: 14px 0 0 !important; color: #555; font-size: 17px !important; line-height: 1.35; }
+.paper-result-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.paper-result-grid-2 { grid-template-columns: 1fr 1fr; }
+.paper-result-card { min-height: 136px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px; border-top: 5px solid #aaa; background: #f0f0f0; text-align: center; }
+.paper-result-card span { font-size: 19px; line-height: 1.3; }
+.paper-result-card strong { margin: 6px 0 2px; font-size: 34px; line-height: 1.15; }
+.paper-result-card small { font-size: 17px; line-height: 1.3; }
+.paper-combined-result { display: flex; justify-content: space-around; align-items: center; min-height: 72px; margin-top: 16px; background: #f0f0f0; font-size: 23px; }
+.paper-combined-result strong { font-size: 25px; }
+.paper-result-takeaway { margin-top: 16px; padding: 12px 18px; background: #fff2e9; }
+.paper-result-takeaway strong { font-size: 19px; }
+.paper-result-takeaway p { margin: 4px 0 0 !important; font-size: 19px !important; line-height: 1.35; }
+.paper-accuracy-layout { display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; align-items: stretch; }
+.paper-accuracy-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 22px; }
+.paper-accuracy-table th, .paper-accuracy-table td { height: 54px; box-sizing: border-box; padding: 8px 18px; border-bottom: 1px solid #bbb; text-align: left; }
+.paper-accuracy-table th { background: #e9e9e9; font-weight: 700; }
+.paper-accuracy-table th:last-child, .paper-accuracy-table td:last-child { width: 150px; text-align: right; }
+.paper-accuracy-table td:last-child { color: var(--lecture-orange); font-weight: 700; }
+.paper-accuracy-table .paper-accuracy-low { background: #fff2e9; }
+.paper-accuracy-summary { display: flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; min-height: 330px; padding: 18px; background: #f0f0f0; text-align: center; }
+.paper-accuracy-summary span { margin-bottom: 8px; color: #555; font-size: 18px; font-weight: 700; }
+.paper-accuracy-summary strong { color: var(--lecture-orange); font-size: 38px; line-height: 1.1; }
+.paper-accuracy-summary b { margin-top: 3px; font-size: 19px; }
+.paper-accuracy-summary hr { width: 80%; margin: 14px 0; border: 0; border-top: 1px solid #bbb; }
+.paper-detail-slide .paper-result-takeaway { margin-top: 16px; }
+.spn-flow { display: grid; grid-template-columns: 1fr 32px 1fr 32px 1.15fr; align-items: center; gap: 8px; }
+.spn-flow article { min-height: 120px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 12px; background: #f0f0f0; text-align: center; }
+.spn-flow article span { color: #666; font-size: 17px; }
+.spn-flow article strong { margin: 4px 0; font-size: 23px; line-height: 1.3; }
+.spn-flow article small { color: #555; font-size: 15px; }
+.spn-flow > b { color: #777; font-size: 24px; text-align: center; }
+.spn-flow .spn-encoder { border: 2px solid #aaa; background: #fff; }
+.spn-branches { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 20px; }
+.spn-branches article { min-height: 135px; box-sizing: border-box; padding: 18px 22px; border-top: 5px solid #aaa; background: #f0f0f0; }
+.spn-branches strong { font-size: 23px; }
+.spn-branches p { margin: 8px 0 0 !important; font-size: 20px !important; line-height: 1.4; }
+.paper-detail-slide .paper-pose-strip { grid-template-columns: 1fr 1fr 1.45fr; margin: 16px 0; }
+.paper-pose-strip article { min-height: 112px; }
+.paper-pose-strip strong { font-size: 25px; }
+.paper-pose-strip span { font-size: 16px; }
+.story-plan-note { margin-top: 30px !important; font-size: 30px !important; }
+.story-slide .lecture-content .story-source { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; color: #656565; font-size: 15px; line-height: 1.4; }
+
+/* 第2回ゼミWeb版を共通デザインに採用（2026-11-18）。座標は1200×900基準。 */
+.lecture-title { inset: 6px 35px auto 52px; }
+.lecture-title h1 { line-height: 1.15; color: #111; }
+.lecture-rule { top: 67px; left: 35px; right: 31px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #f27509, #ffeadc); }
+.lecture-content { inset: 111px 52px 145px; line-height: 1.15; }
+.lecture-content p { line-height: 1.35; }
+.lecture-content li { line-height: 1.2; }
+.agenda-progress { height: 37px; background: #e67214; font-size: 20px; }
+.agenda-progress ol { gap: 30px; padding: 0 0 0 42px; }
+.agenda-progress li { color: #f8b27a; }
+.agenda-progress li.current { color: #fff; }
+.agenda-progress-credit { position: absolute; right: 86px; bottom: 5px; display: flex; gap: 7px; font: 700 14px/1.2 Arial, sans-serif; white-space: nowrap; }
+.agenda-progress-page { width: 70px; height: 37px; background: #d9d9d9; color: #000; font-size: 26px; }
+.lecture-summary { position: absolute; left: 52px; right: 52px; bottom: 82px; min-height: 66px; display: flex; align-items: center; justify-content: center; color: var(--lecture-orange); font-size: 33.4px; line-height: 1.2; font-weight: 700; text-align: center; }
+.lecture-summary p { margin: 0; font-size: inherit; line-height: inherit; }
+.lecture-summary strong { color: inherit; }
+.lecture-summary .summary-detail { font-size: 26px; line-height: 1.3; }
+.lecture-summary .summary-detail strong { display: block; margin-bottom: 5px; }
+.lecture-source { position: absolute; left: 52px; right: 52px; bottom: 58px; color: #656565; font-size: 15px; line-height: 1.3; }
+.lecture-source p { margin: 0; font-size: inherit; line-height: inherit; }
+.lecture-source .paper-source-line, .lecture-source .story-source { position: static; margin: 0 !important; font-size: 15px !important; line-height: 1.3; }
+.cover-badge { position: absolute; top: 29px; right: 29px; padding: 6px 16px; background: #d9d9d9; color: #000; font-size: 30px; font-weight: 700; line-height: 1.2; }
+.cover-rule { height: 8px; border-radius: 4px; background: linear-gradient(90deg, #f27509, #ffeadc); }
+.cover-bottom { left: 75px; right: 29px; width: auto; max-width: none; transform: none; grid-template-columns: 245px 320px 1fr; column-gap: 0; }
+.cover-author { text-align: left; }
+.cover-logo { padding-left: 44px; }
+.chapter-divider-title { top: 412px; left: 75px; }
+.chapter-divider-title h1 { font-size: 46px; }
+.chapter-divider-rule { top: 482px; left: 52px; right: 52px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #f27509, #ffeadc); }
+.agenda-slide .lecture-content { inset: 111px 52px 145px; }
+.agenda-list { gap: 40px; padding-left: 25px; }
+.agenda-row { grid-template-columns: 45px 1fr; font-size: 40px; line-height: 1.2; font-weight: 700; }
+.agenda-number { font-size: 40px; }
+.story-slide .lecture-content, .paper-intro-slide .lecture-content, .paper-detail-slide .lecture-content { inset: 111px 52px 185px; }
+.paper-intro-copy .paper-kicker, .paper-link-kicker { color: var(--lecture-orange); }
+.paper-cover { box-shadow: none; border-color: #ddd; }
+.paper-connection { background: #ededed; }
+.paper-context-card, .paper-method-card, .paper-result-card, .paper-data-strip article, .spn-flow article, .spn-branches article { background: #ededed; }
+.paper-context-card { border-left: 0; border-top: 4px solid #b7b7b7; }
+.paper-context-card strong { font-size: 28px; }
+.paper-context-card span { font-size: 24px; }
+.paper-data-strip span { font-size: 22px; }
+.paper-method-card p { font-size: 26px !important; line-height: 1.4; }
+.paper-method-card strong { font-size: 30px; }
+.paper-method-card span { font-size: 22px; }
+.paper-method-note { font-size: 22px !important; }
+.paper-accuracy-table { font-size: 28px; }
+.paper-accuracy-table th, .paper-accuracy-table td { border: 1.6667px solid #fff; line-height: 1.1; }
+.paper-accuracy-table th { background: #d9d9d9; text-align: center; }
+.paper-accuracy-table td { background: #ededed; }
+.paper-accuracy-table tr:nth-child(even) td { background: #f5f5f5; }
+.paper-accuracy-table th:last-child, .paper-accuracy-table td:last-child { width: 180px; text-align: center; }
+.paper-accuracy-table .paper-accuracy-low td { background: #fff4eb; }
+.paper-accuracy-summary { background: #ededed; border-left: 0; }
+.paper-accuracy-summary span, .paper-accuracy-summary b { font-size: 24px; }
+.paper-result-card strong { color: var(--lecture-orange); font-size: 38px; }
+.paper-result-card span, .paper-result-card small { font-size: 24px; }
+.paper-pose-strip span { font-size: 22px; }
+.spn-flow article span { font-size: 22px; }
+.spn-flow article strong { font-size: 28px; }
+.spn-flow article small { font-size: 20px; }
+.spn-branches strong { font-size: 28px; }
+.spn-branches p { font-size: 26px !important; }
+.workflow-table td { background: #f2f2f2; }
+.workflow-table td.workflow-arrow, .workflow-table td.workflow-input { background: transparent; }
+.workflow-table td.proposed-node { background: #fff4eb; color: #151515; }
+
+/* 制作ルールの適用。1200px幅では30pxが18pt相当。本文の自動縮小は禁止。 */
+.lecture-content { inset: 111px 52px 145px; font-size: 30px; line-height: 1.25; }
+.story-slide .lecture-content, .paper-intro-slide .lecture-content, .paper-detail-slide .lecture-content { inset: 111px 52px 145px; }
+.lecture:has(.lecture-summary) .lecture-content { bottom: 200px; }
+.lecture-content :is(p, span, small, td, th, b, figcaption, strong, dt, dd) { font-size: 30px !important; }
+.agenda-slide .agenda-row span { font-size: 40px !important; }
+.lecture-content :is(p, li) { line-height: 1.25; }
+.lecture-title h1 { padding: 0; }
+.lecture-summary { font-size: 40px; }
+.lecture-summary .summary-detail { font-size: 30px; line-height: 1.2; }
+.lecture-source, .lecture-source p, .lecture-source .paper-source-line, .lecture-source .story-source { font-size: 15px !important; line-height: 1.3; }
+.lecture-content :is(.paper-source-line, .story-source) { font-size: 15px !important; line-height: 1.3; }
+.lecture-content .paper-result-card strong { font-size: 56.6667px !important; }
+.lecture-content .paper-accuracy-summary strong { font-size: 56.6667px !important; }
+.lecture-content .paper-data-strip strong { font-size: 33.3333px !important; }
+.lecture-content .paper-data-strip.paper-pose-strip strong { font-size: 56.6667px !important; }
+.paper-detail-slide .paper-pose-strip { grid-template-columns: 1fr 1fr 1.9fr; }
+.paper-context-card, .paper-result-card, .spn-branches article { border: 0; }
+.paper-cover { border: 0; box-shadow: none; padding: 0; background: transparent; }
+.paper-cover figcaption { text-align: left; margin-top: 12px; }
+.paper-intro { grid-template-columns: .9fr 1.1fr; gap: 30px; }
+.paper-intro-copy .paper-kicker { margin-bottom: 16px; line-height: 1.25; }
+.paper-intro-copy h2 { margin-bottom: 20px; font-size: 33.3333px; }
+.paper-intro-copy .paper-intro-summary { margin-bottom: 16px; }
+.paper-connection { margin-top: 20px; padding: 0; background: transparent; }
+.paper-connection span { margin-bottom: 8px; color: #151515; }
+.paper-connection strong { color: var(--lecture-orange); }
+.term-definition { margin: 16px 0 !important; }
+.paper-pdf-preview { width: 120px; height: auto; border: 0 !important; padding: 0; }
+.paper-pdf-preview img { height: 140px; }
+.paper-link-card { grid-template-columns: 120px minmax(0,1fr); gap: 16px; padding: 12px; min-height: 230px; background: transparent; }
+.paper-link-copy strong { margin-bottom: 8px; }
+.paper-link-copy p { margin: 0; }
+.paper-link-kicker { margin-bottom: 6px; }
+.workflow-table td { font-size: 30px; line-height: 1.2; }
+.workflow-table td.workflow-arrow { width: 20px; }
+.workflow-images td:nth-child(2n) { width: 20px; }
+.issue-card { grid-template-columns: 125px minmax(0,1fr); min-height: 240px; gap: 14px; background: transparent; padding: 0; }
+.issue-card img { width: 125px; height: 160px; object-fit: contain; }
+.issue-card strong { margin-bottom: 14px; }
+.story-slide .workflow-images { margin-bottom: 22px; }
+.story-slide .lecture-content .story-issues-title { margin-bottom: 20px; }
+.paper-context-grid { grid-template-columns: 1fr 1fr; gap: 20px 32px; }
+.paper-context-card { min-height: 95px; padding: 12px 16px; }
+.paper-context-card strong { margin-bottom: 8px; }
+.paper-caption-flow { font-size: 30px; gap: 12px; padding: 12px; flex-wrap: wrap; line-height: 1.25; }
+.paper-data-strip article { padding: 10px 12px; }
+.paper-method-card { padding: 16px; min-height: 270px; }
+.paper-method-card strong { line-height: 1.2; margin-bottom: 16px; }
+.paper-method-card p { font-size: 30px !important; line-height: 1.25; }
+.paper-method-note { margin-top: 18px !important; }
+.paper-accuracy-table th, .paper-accuracy-table td { height: 60px; }
+.paper-accuracy-summary { min-height: 360px; }
+.spn-flow article { min-height: 155px; padding: 12px; }
+.spn-branches article { padding: 16px; min-height: 150px; }
+.spn-branches p { font-size: 30px !important; line-height: 1.25; }
+.metric-definitions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; margin: 0 0 20px; }
+.metric-definitions > div { display: flex; flex-direction: column; }
+.metric-definitions dt { font-weight: 700; }
+.metric-definitions dd { margin: 0; line-height: 1.2; }
+.metric-definitions > div:last-child { grid-column: auto; }
+.cover-english p, .cover-advisor, .cover-affiliation, .cover-author small { font-size: 30px; }
+.cover-bottom { height: 160px; grid-template-columns: 300px 240px 1fr; }
+.cover-affiliation { white-space: normal; line-height: 1.2; }
+.cover-affiliation p { line-height: 1.4; }
+.cover-author p { line-height: 1.4; }
+.cover-logo { border-left: 0; padding-left: 30px; }
+.agenda-progress-credit { font-family: Meiryo, 'メイリオ', sans-serif; }
+
+/* 介入検知の研究報告。本文30px、実画像は元の比率を保持する。 */
+.report-process { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 24px 0 32px; }
+.report-process td { padding: 20px 10px; background: #ededed; text-align: center; vertical-align: middle; line-height: 1.25; }
+.report-process td:first-child { width: 25%; }
+.report-process td:last-child { width: 37%; }
+.report-process td.report-arrow { width: 35px; padding: 0; background: transparent; color: #555; }
+.report-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0; }
+.report-table th, .report-table td { padding: 14px 12px; border: 1.6667px solid white; vertical-align: middle; line-height: 1.25; }
+.report-table th { background: #d9d9d9; color: #151515; font-weight: 700; text-align: center; }
+.report-table td { background: #ededed; }
+.report-table tbody tr:nth-child(even) td { background: #f5f5f5; }
+.report-conditions th { width: 19%; }
+.report-conditions td { text-align: left; }
+.lecture-content .report-question-heading { margin: 22px 0 12px; }
+.report-question { margin: 0 !important; padding: 0; background: transparent; }
+.report-metrics { margin: 24px 0 28px; }
+.report-metrics th, .report-metrics td { padding: 20px 6px; text-align: center; }
+.report-emphasis { color: var(--lecture-orange); font-weight: 700; }
+.report-metric-definition { margin-bottom: 26px !important; }
+.report-example-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.report-example-pair figure { margin: 0; min-width: 0; }
+.report-example-pair h2 { text-align: center; margin-bottom: 14px; }
+.report-example-pair img { display: block; width: 100%; height: 350px; object-fit: contain; background: #151515; }
+.report-example-pair figcaption { margin-top: 12px; line-height: 1.25; }
+.report-example-note { margin-top: 20px !important; }
+.report-limits th, .report-limits td { padding: 20px 18px; }
+.report-limits td { text-align: left; }
+.report-limit-note { margin-top: 26px !important; }
+
+/* 工程図：FlowChart.vue（入出力は平行四辺形、処理は長方形、矢印は境界から境界まで）2026-11-18 */
+.lecture-content .story-flow { margin: 24px 0 28px; }
+.lecture-content .paper-flow { margin-top: 20px; }
+.lecture-content .report-flow { margin: 22px 0 30px; }
+.lecture-content .spn-flowchart { margin: 6px 0 24px; }
+.spn-flowchart .flow-text strong, .spn-flowchart .flow-text span, .spn-flowchart .flow-text small { display: block; font-size: 30px; line-height: 1.2; }
+.spn-flowchart .flow-text strong { margin: 2px 0; color: #ed7d31; font-weight: 700; }
+.spn-flowchart .flow-text span, .spn-flowchart .flow-text small { color: #151515; font-weight: 400; }
+/* 通常の文字は黒 #151515、強調はオレンジの太字（PowerPoint書式ルール・第2回ゼミの配色指定）2026-11-18 */
+.paper-detail-slide .paper-detail-lead, .paper-method-note, .paper-method-card span, .paper-accuracy-summary span, .paper-cover figcaption { color: #151515; }
+.lecture-summary .summary-detail strong { font-weight: 700; }
+.metric-definitions > div.metric-definition-wide { grid-column: 1 / -1; flex-direction: row; gap: 0.5em; }/* 17枚目：Diceの説明を加えた分の高さを、余白で吸収する（文字は縮小しない） */
+.paper-results-slide .metric-definitions { margin-bottom: 8px; row-gap: 4px; }
+.paper-results-slide .paper-result-card { min-height: 0; padding-top: 6px; padding-bottom: 6px; }
+.paper-results-slide .paper-result-card strong { margin: 0; }
+.paper-results-slide .paper-pose-strip { margin: 10px 0 0; }
+.paper-results-slide .paper-pose-strip article { min-height: 0; padding-top: 6px; padding-bottom: 6px; }
+/* 改行は語や文節の切れ目で行う（2026-11-18本人指定）。日本語を文節単位で折り返す */
+.slidev-layout { word-break: auto-phrase; }.nowrap { white-space: nowrap; }

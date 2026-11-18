@@ -1,0 +1,146 @@
+{
+  "source_pptx": "D:\\研究室関係\\20261019_研究報告1_松本浩輝.pptx",
+  "source_sha256": "147266e636efd5da45b8e922bb1cdeb81057faf3e77fa9be9767ccd92071059f",
+  "reused_source_pages": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "images": [
+    {
+      "pptx_member": "ppt/media/image10.svg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image10.svg",
+      "sha256": "b3bb23eef9dc9322937c981619856b8b1ddfd08ad54664cabdd3cf80850157b4"
+    },
+    {
+      "pptx_member": "ppt/media/image11.svg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image11.svg",
+      "sha256": "35b0a2e6e02eac3e507b33bb41b0de3d475bfd25019dfb22225f750f2012663c"
+    },
+    {
+      "pptx_member": "ppt/media/image12.svg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image12.svg",
+      "sha256": "1e7fdbc3716f3271d2cf6562ef67bc54cfb69aca4f4c167017a975bccb09098d"
+    },
+    {
+      "pptx_member": "ppt/media/image13.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image13.png",
+      "sha256": "4b61ea2359413774b72455e7ca612196265d72efefad28ce31a0e5e1addffee5"
+    },
+    {
+      "pptx_member": "ppt/media/image14.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image14.png",
+      "sha256": "01781eab7519dbf6ad05eb0c58d021e710b1d204c0352ea0cf98b3869a182759"
+    },
+    {
+      "pptx_member": "ppt/media/image15.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image15.png",
+      "sha256": "1198a8762c6eb6bd0a7aa418be5e11c1e010ceaa1f540725d595451ecd835647"
+    },
+    {
+      "pptx_member": "ppt/media/image16.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image16.png",
+      "sha256": "dd94a79d59e3f1b5825fd388ec4ba7c15a8a40e17c5c3dddcb9b7630e2913dc9"
+    },
+    {
+      "pptx_member": "ppt/media/image17.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image17.png",
+      "sha256": "fe613948858fef9f6e115fa583b02c20b3b67ffcbace982d7fdc3141e0c2d36b"
+    },
+    {
+      "pptx_member": "ppt/media/image18.jpeg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image18.jpeg",
+      "sha256": "e4b50fc81323b29a8f108ce49265e0636a746130606944ab125bdc5a2342c4ab"
+    },
+    {
+      "pptx_member": "ppt/media/image19.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image19.png",
+      "sha256": "f2cc9831fb13ab68119d99d80e8c88f03549912cab1b0458052bda693f13df24"
+    },
+    {
+      "pptx_member": "ppt/media/image20.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image20.png",
+      "sha256": "c07aa78a30a9f0f9cd86987fb3a74dd0ac9d69bded1ef5e449242767f37e0897"
+    },
+    {
+      "pptx_member": "ppt/media/image21.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image21.png",
+      "sha256": "95afbf85519c7ae8c51d3b5a0191af71586d89b470fae90d0fb738b323aaa1c9"
+    },
+    {
+      "pptx_member": "ppt/media/image22.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image22.png",
+      "sha256": "4881a8068029ef209ec539dfa98c36186c600dd33d2b412acfad4eab541187c0"
+    },
+    {
+      "pptx_member": "ppt/media/image23.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image23.png",
+      "sha256": "b3dc305d7d2fc7e204e98a84d40cf62b826470ade56f6f5e6b94fdec2d987028"
+    },
+    {
+      "pptx_member": "ppt/media/image6.jpeg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image6.jpeg",
+      "sha256": "f6d60a1fd9672ad0f0c6802988c661458e2702632d407e9d514d47ca9c8699a8"
+    },
+    {
+      "pptx_member": "ppt/media/image7.png",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image7.png",
+      "sha256": "76018ef86d50d24b0765b6ce16b06ba85038aebd58a0d2ca8f7cd51e1a1358a2"
+    },
+    {
+      "pptx_member": "ppt/media/image8.svg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image8.svg",
+      "sha256": "5bed0c7959386d4ece227000d15595f3383a01dc47dd49ac8808b3329731f51b"
+    },
+    {
+      "pptx_member": "ppt/media/image9.jpeg",
+      "source_asset": null,
+      "source_kind": "original_embedded_picture",
+      "web_path": "/images/reused-research-report/image9.jpeg",
+      "sha256": "17124bf39a49efef30398aac405143392088583e87c41cd2d0e13c28132f2560"
+    }
+  ],
+  "chart_source": "ppt/charts/chart1.xml numeric cache; external Book2 workbook not embedded",
+  "chart_changes": [
+    "Legend corrected from total births to low birth weight infant count; original counts preserved",
+    "Count axis starts at zero",
+    "Takeaway describes recent share rather than a monotonic increase"
+  ],
+  "official_crosscheck": "https://www.mhlw.go.jp/content/10900000/001591353.pdf",
+  "staffing_note": "3 infants per nurse refers to NICU; do not generalize to GCU"
+}
